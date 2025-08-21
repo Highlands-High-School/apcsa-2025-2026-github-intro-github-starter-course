@@ -1,4 +1,4 @@
-# :wave: The Basics of GitHub 
+# :wave: Pull Request 
 
 ## 🤓 Course overview and learning outcomes 
 
